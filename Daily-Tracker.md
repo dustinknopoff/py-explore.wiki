@@ -1,5 +1,3 @@
-# Daily Tracker
-
 ## How to Install
 
 This script is intended to run in Pythonista on iOS. It works equally well on desktop OSs. 
